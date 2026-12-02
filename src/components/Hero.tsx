@@ -5,8 +5,6 @@ import Link from "next/link";
 import {
   FaGithub,
   FaLinkedin,
-  FaTwitter,
-  FaFacebook,
   FaDownload,
 } from "react-icons/fa";
 import {
@@ -19,23 +17,13 @@ import {
 const socialLinks = [
   {
     name: "GitHub",
-    href: "https://github.com",
+    href: "https://github.com/Tah56",
     icon: FaGithub,
   },
   {
     name: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/tanzim-ahmed727",
     icon: FaLinkedin,
-  },
-  {
-    name: "Twitter",
-    href: "https://twitter.com",
-    icon: FaTwitter,
-  },
-  {
-    name: "Facebook",
-    href: "https://facebook.com",
-    icon: FaFacebook,
   },
 ];
 
@@ -70,15 +58,16 @@ export default function Hero() {
               variants={fadeUp}
               className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300 mb-6"
             >
-              Junior Frontend Developer
+              Frontend Engineer
             </motion.h2>
             <motion.p
               variants={fadeUp}
               className="text-slate-400 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed"
             >
-              I build clean, responsive, and user-friendly interfaces with
-              modern frontend technologies. Passionate about learning, writing
-              readable code, and turning designs into delightful experiences.
+              I build responsive dashboards and payment interfaces with
+              TypeScript, React, and Next.js. I also integrate REST APIs and
+              deployed services to create practical, user-friendly web
+              applications.
             </motion.p>
 
             {/* CTA Buttons */}

@@ -1,6 +1,6 @@
 "use client";
 
-import { FaGithub, FaLinkedin, FaTwitter, FaHeart } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaHeart } from "react-icons/fa";
 import { motion, MotionFadeUp } from "@/components/motion";
 
 export default function Footer() {
@@ -29,16 +29,11 @@ export default function Footer() {
 
           <div className="flex items-center gap-4">
             {[
-              { href: "https://github.com", label: "GitHub", Icon: FaGithub },
+              { href: "https://github.com/Tah56", label: "GitHub", Icon: FaGithub },
               {
-                href: "https://linkedin.com",
+                href: "https://www.linkedin.com/in/tanzim-ahmed727",
                 label: "LinkedIn",
                 Icon: FaLinkedin,
-              },
-              {
-                href: "https://twitter.com",
-                label: "Twitter",
-                Icon: FaTwitter,
               },
             ].map(({ href, label, Icon }) => (
               <motion.a

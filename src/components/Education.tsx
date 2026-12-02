@@ -14,14 +14,14 @@ const education = [
     institution: "Barguna Polytechnic Institute",
     period: "2nd Year · Ongoing",
     details:
-      "Currently studying Computer Science & Technology as a 2nd-year diploma student. Building a strong foundation in programming, web development, databases, and computer fundamentals while practicing modern frontend skills.",
+      "Studying programming fundamentals, data structures, database systems, web development, and computer science fundamentals.",
   },
   {
-    degree: "Secondary School Certificate (SSC)",
-    institution: "National Ideal School",
-    period: "2025",
+    degree: "Complete Web Development Course",
+    institution: "Programming Hero · MERN Stack Bootcamp",
+    period: "Dec 2025 – Jun 2026",
     details:
-      "Completed SSC in 2025. Developed an early interest in computers and technology, which led to pursuing a diploma in Computer Science & Technology.",
+      "Six-month intensive program covering JavaScript, MongoDB, Express, React, Node.js, authentication, REST APIs, and production deployment.",
   },
 ];
 

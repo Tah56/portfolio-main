@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tanzim Ahmed | Junior Frontend Developer",
+  title: "Tanzim Ahmed | Frontend Engineer",
   description:
-    "Portfolio of Tanzim Ahmed – Junior Frontend Developer passionate about building modern, responsive web experiences with React, Next.js, and Tailwind CSS.",
+    "Portfolio of Tanzim Ahmed – frontend engineer building responsive dashboards and payment interfaces with React, Next.js, TypeScript, and Tailwind CSS.",
   keywords: [
-    "Junior Frontend Developer",
+    "Frontend Engineer",
+    "Frontend Developer",
     "React",
     "Next.js",
     "Portfolio",

@@ -1,4 +1,4 @@
-# Tanzim Ahmed – Junior Frontend Developer Portfolio
+# Tanzim Ahmed – Frontend Engineer Portfolio
 
 A modern, fully responsive personal portfolio website built with **Next.js 15**, **TypeScript**, and **Tailwind CSS**.
 

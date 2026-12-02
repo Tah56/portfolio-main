@@ -51,7 +51,7 @@ export default function Contact() {
               <MotionStagger className="space-y-5" fast>
                 <MotionItem>
                   <a
-                    href="mailto:tanzim.ahmed@example.com"
+                    href="mailto:tanzimahmed575@gmail.com"
                     className="flex items-center gap-4 text-slate-300 hover:text-indigo-400 transition-colors group"
                   >
                     <motion.div
@@ -62,14 +62,14 @@ export default function Contact() {
                     </motion.div>
                     <div>
                       <p className="text-sm text-slate-500">Email</p>
-                      <p className="font-medium">tanzimahmed575@.com</p>
+                      <p className="font-medium">tanzimahmed575@gmail.com</p>
                     </div>
                   </a>
                 </MotionItem>
 
                 <MotionItem>
                   <a
-                    href="tel:+15551234567"
+                    href="tel:+8801611332175"
                     className="flex items-center gap-4 text-slate-300 hover:text-indigo-400 transition-colors group"
                   >
                     <motion.div
@@ -80,7 +80,7 @@ export default function Contact() {
                     </motion.div>
                     <div>
                       <p className="text-sm text-slate-500">Phone</p>
-                      <p className="font-medium">+1 (555) 123-4567</p>
+                      <p className="font-medium">+880 1611 332175</p>
                     </div>
                   </a>
                 </MotionItem>

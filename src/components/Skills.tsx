@@ -10,7 +10,7 @@ import { FaCode, FaPaintBrush, FaTools } from "react-icons/fa";
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Languages & Frameworks",
     icon: FaCode,
     skills: [
       { name: "HTML5 & CSS3", level: 90 },
@@ -19,17 +19,18 @@ const skillCategories = [
       { name: "Next.js", level: 75 },
       { name: "Tailwind CSS", level: 88 },
       { name: "TypeScript", level: 70 },
+      { name: "Node.js & Express", level: 78 },
     ],
   },
   {
-    title: "UI & Styling",
+    title: "Database & APIs",
     icon: FaPaintBrush,
     skills: [
-      { name: "Responsive Design", level: 90 },
-      { name: "Flexbox & Grid", level: 88 },
-      { name: "CSS Animations", level: 75 },
-      { name: "Figma (basics)", level: 68 },
-      { name: "Accessibility (a11y)", level: 72 },
+      { name: "MongoDB Atlas", level: 82 },
+      { name: "Prisma ORM", level: 75 },
+      { name: "REST API Development", level: 85 },
+      { name: "Better Auth", level: 78 },
+      { name: "Cloudflare R2", level: 70 },
     ],
   },
   {
@@ -40,7 +41,9 @@ const skillCategories = [
       { name: "VS Code", level: 90 },
       { name: "npm / package managers", level: 80 },
       { name: "Chrome DevTools", level: 78 },
-      { name: "REST APIs (consuming)", level: 75 },
+      { name: "Postman", level: 82 },
+      { name: "Vercel", level: 78 },
+      { name: "SSLCommerz", level: 72 },
     ],
   },
 ];
